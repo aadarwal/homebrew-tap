@@ -1,9 +1,9 @@
 class ModelSwitcher < Formula
   desc "Run claude and codex on whichever subscription account has room, and rotate a walled pane in place"
   homepage "https://github.com/nonlocally/model-switcher"
-  url "https://github.com/nonlocally/model-switcher/releases/download/v0.4.5/model-switcher-v0.4.5.tar.gz"
-  sha256 "81c4510fb2b500c8365bcde9786dcf23d9c452bd0680d8dcbd69a5bd061c1967"
-  version "0.4.5"
+  url "https://github.com/nonlocally/model-switcher/releases/download/v0.4.6/model-switcher-v0.4.6.tar.gz"
+  sha256 "7c7b7987cc8e330aa2f3bd1aa7e9dd77092fda9816df15c02a1c5ea4759327df"
+  version "0.4.6"
   license "MIT"
 
   depends_on "node"
